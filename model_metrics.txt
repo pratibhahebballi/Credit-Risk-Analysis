@@ -1,0 +1,12 @@
+Random Forest evaluation on the synthetic hold-out test split
+Accuracy: 0.783
+ROC-AUC: 0.804
+
+              precision    recall  f1-score   support
+
+           0       0.64      0.69      0.66        74
+           1       0.86      0.83      0.84       166
+
+    accuracy                           0.78       240
+   macro avg       0.75      0.76      0.75       240
+weighted avg       0.79      0.78      0.79       240
